@@ -30,7 +30,7 @@
 
 1. **克隆或下载代码**
    ```bash
-   git clone https://github.com/yourusername/oracle-inspector.git
+   git clone https://github.com/Zhh9126/Oracledbcheck.git
    cd oracle-inspector
    ```
 
@@ -49,7 +49,7 @@
 
 4. **运行工具**
    ```bash
-   python oracle_inspector.py
+   python main.py
    ```
 
 ### 首次运行
@@ -84,7 +84,7 @@
 ### 命令行参数（高级）
 
 ```bash
-python oracle_inspector.py -C templates/sqltemplates.ini
+python main.py -C templates/sqltemplates.ini
 ```
 - `-C` 或 `--sqltemplates`：指定自定义SQL模板文件路径（默认为`templates/sqltemplates.ini`）
 - `-L` 或 `--label`：预留标签参数（暂未使用）
